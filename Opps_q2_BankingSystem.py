@@ -1,6 +1,6 @@
 class Account:
     def __init__(self,bal,acc):#arguments#
-        self.balance=bal
+        self.balance=bal#variables
         self.account_no=acc
 #OBJECTS#
     
