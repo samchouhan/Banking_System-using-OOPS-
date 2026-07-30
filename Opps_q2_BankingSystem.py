@@ -3,6 +3,7 @@ class Account:
         self.balance=bal#variables
         self.account_no=acc
 #OBJECTS#
+    #Functions#
     
     #debit method
     def debit(self,amount):
