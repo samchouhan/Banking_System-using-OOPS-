@@ -1,5 +1,5 @@
 class Account:
-    def __init__(self,bal,acc):
+    def __init__(self,bal,acc):#arguments#
         self.balance=bal
         self.account_no=acc
         
